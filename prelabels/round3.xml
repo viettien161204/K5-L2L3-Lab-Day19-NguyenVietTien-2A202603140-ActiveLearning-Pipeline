@@ -1,0 +1,58 @@
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="d19_017.jpg" width="480" height="300">
+    <box label="car" xtl="382.97" ytl="137.90" xbr="434.73" ybr="165.42" occluded="0" z_order="0" />
+    <box label="car" xtl="0.03" ytl="148.06" xbr="15.94" ybr="167.41" occluded="0" z_order="0" />
+  </image>
+  <image id="1" name="d19_057.jpg" width="480" height="300" />
+  <image id="2" name="d19_061.jpg" width="480" height="300" />
+  <image id="3" name="d19_063.jpg" width="480" height="300">
+    <box label="car" xtl="206.62" ytl="138.26" xbr="262.82" ybr="181.99" occluded="0" z_order="0" />
+    <box label="truck" xtl="52.04" ytl="136.42" xbr="83.95" ybr="158.76" occluded="0" z_order="0" />
+  </image>
+  <image id="4" name="d19_073.jpg" width="480" height="300">
+    <box label="car" xtl="51.66" ytl="139.36" xbr="101.78" ybr="170.42" occluded="0" z_order="0" />
+    <box label="car" xtl="132.86" ytl="138.55" xbr="153.39" ybr="155.71" occluded="0" z_order="0" />
+  </image>
+  <image id="5" name="d19_077.jpg" width="480" height="300">
+    <box label="car" xtl="207.96" ytl="136.11" xbr="248.29" ybr="166.07" occluded="0" z_order="0" />
+  </image>
+  <image id="6" name="d19_080.jpg" width="480" height="300">
+    <box label="car" xtl="0.35" ytl="146.95" xbr="44.96" ybr="163.25" occluded="0" z_order="0" />
+  </image>
+  <image id="7" name="d19_136.jpg" width="480" height="300">
+    <box label="car" xtl="174.32" ytl="140.57" xbr="209.66" ybr="167.84" occluded="0" z_order="0" />
+    <box label="car" xtl="205.28" ytl="143.84" xbr="220.59" ybr="161.69" occluded="0" z_order="0" />
+  </image>
+  <image id="8" name="d19_142.jpg" width="480" height="300">
+    <box label="car" xtl="277.63" ytl="157.58" xbr="314.34" ybr="184.98" occluded="0" z_order="0" />
+    <box label="car" xtl="275.45" ytl="155.59" xbr="293.11" ybr="179.12" occluded="0" z_order="0" />
+  </image>
+  <image id="9" name="d19_143.jpg" width="480" height="300">
+    <box label="car" xtl="388.16" ytl="136.56" xbr="474.80" ybr="186.40" occluded="0" z_order="0" />
+    <box label="car" xtl="358.11" ytl="139.93" xbr="401.80" ybr="176.14" occluded="0" z_order="0" />
+    <box label="car" xtl="333.28" ytl="131.20" xbr="379.38" ybr="165.52" occluded="0" z_order="0" />
+    <box label="car" xtl="457.48" ytl="148.64" xbr="479.89" ybr="198.64" occluded="0" z_order="0" />
+  </image>
+  <image id="10" name="d19_149.jpg" width="480" height="300">
+    <box label="car" xtl="130.85" ytl="136.97" xbr="187.59" ybr="177.26" occluded="0" z_order="0" />
+    <box label="car" xtl="277.56" ytl="137.60" xbr="318.42" ybr="167.15" occluded="0" z_order="0" />
+  </image>
+  <image id="11" name="d19_189.jpg" width="480" height="300">
+    <box label="car" xtl="161.01" ytl="128.62" xbr="310.40" ybr="238.69" occluded="0" z_order="0" />
+    <box label="car" xtl="167.13" ytl="139.99" xbr="189.32" ybr="159.64" occluded="0" z_order="0" />
+  </image>
+  <image id="12" name="d19_199.jpg" width="480" height="300">
+    <box label="car" xtl="101.03" ytl="135.71" xbr="144.39" ybr="163.84" occluded="0" z_order="0" />
+  </image>
+  <image id="13" name="d19_240.jpg" width="480" height="300">
+    <box label="car" xtl="458.30" ytl="133.83" xbr="480.00" ybr="164.96" occluded="0" z_order="0" />
+    <box label="car" xtl="411.31" ytl="140.58" xbr="444.26" ybr="159.11" occluded="0" z_order="0" />
+  </image>
+  <image id="14" name="d19_277.jpg" width="480" height="300">
+    <box label="car" xtl="120.93" ytl="142.52" xbr="158.25" ybr="165.75" occluded="0" z_order="0" />
+    <box label="car" xtl="225.48" ytl="139.84" xbr="253.92" ybr="163.10" occluded="0" z_order="0" />
+    <box label="car" xtl="297.54" ytl="128.66" xbr="360.92" ybr="174.67" occluded="0" z_order="0" />
+    <box label="car" xtl="267.59" ytl="144.93" xbr="293.93" ybr="161.18" occluded="0" z_order="0" />
+  </image>
+</annotations>
